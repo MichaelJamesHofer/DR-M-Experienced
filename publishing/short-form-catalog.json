@@ -1,7 +1,7 @@
 {
   "$schema": "./short-form-catalog.schema.json",
   "schemaVersion": 2,
-  "revision": 18,
+  "revision": 19,
   "lastVerifiedAt": "2026-12-01T06:38:12.673176+00:00",
   "authority": {
     "metadata": "publishing/short-form-catalog.json",
@@ -1174,10 +1174,10 @@
         ]
       },
       "master": {
-        "uri": "dropbox:Continuation/ubuntu-20260922-v004/renders/review_mp4/S06_REVIEWFIX_REVIEW_v001.mp4",
+        "uri": "dropbox:Production/Short-form Current Release/publishing/rolodex_reconciliation_20261014_v001/runs/20261201_S06_NATIVE_PRESENTATION_v003/review/S06_INFORMATION_AND_TOPIC_REVIEW_v003.mp4",
         "status": "verified",
-        "sha256": "62afba7a9a0f1d669f1d0d6ea8a97a9b16db435dfe9b9ca18d9c2f1fffad9cfb",
-        "sizeBytes": 31025689,
+        "sha256": "9eef663c59d48e8253a14bfce37edddde6df8e7f5a56323f4c9c8cde1493aeda",
+        "sizeBytes": 40749711,
         "container": "mp4",
         "durationSeconds": 59.0,
         "width": 1080,
@@ -1189,14 +1189,16 @@
         "audioChannels": 2
       },
       "poster": {
-        "websitePath": "/images/shorts/olive-oil-and-polyphenols.jpg",
-        "sha256": "b72032abac98a6e00d38c7d67324197c888c39c3ce98346e74c3cf57ba1468d3",
-        "sizeBytes": 207345,
-        "width": 720,
-        "height": 1280,
-        "sourcePlatform": "local_master",
-        "sourceMasterSha256": "62afba7a9a0f1d669f1d0d6ea8a97a9b16db435dfe9b9ca18d9c2f1fffad9cfb",
-        "capturedAt": "2026-09-23T16:41:11.923973+00:00"
+        "websitePath": "/images/shorts/olive-oil-and-polyphenols-cover-20261201-v001.webp",
+        "sha256": "88a2e3dc63a061185ba0a4f869df625a7aa8bc3e7abf3e66fd7dacb251ad8295",
+        "sizeBytes": 180770,
+        "width": 1080,
+        "height": 1920,
+        "sourcePlatform": "generated_artwork",
+        "sourceArtworkUri": "dropbox:Production/Short-form Current Release/publishing/rolodex_reconciliation_20261014_v001/runs/20261201_S06_FAITHFUL_ART_v001/media/S06_FAITHFUL_INFORMATION_COVER_v001.png",
+        "sourceArtworkSha256": "54c9292bd8b74059088673ee709ff32361ddf4bdb9d48bc059c86e66081d1228",
+        "sourceArtworkSizeBytes": 1517379,
+        "preparedAt": "2026-12-02T06:38:24.122844+00:00"
       },
       "destinationCopy": {
         "instagramCaption": "An olive-oil shopping find starts a useful conversation about polyphenols.\n\nDr. David Musnick shows a Tunisian organic olive oil and explains why he pays attention to plant compounds called polyphenols. He shares everyday uses, including vegetables and salad dressing.\n\nExplore the food-and-brain episode for more ways to think about food choices.\nhttps://drmexperienced.com/episodes/episode-8-food-and-the-brain/\n\nEducational content; not individualized medical advice.\n\nAI-generated educational illustrations; original recorded voice and footage.\n\n#DrMExperienced #OliveOil #Polyphenols",
@@ -1248,6 +1250,18 @@
           "id": "7688783530834332942",
           "url": "https://www.tiktok.com/@drmexperienced/video/7688783530834332942"
         }
+      },
+      "shareImage": {
+        "websitePath": "/images/shorts/olive-oil-and-polyphenols-share-20261201-v001.webp",
+        "sha256": "74fa4f7141e3f026861d66460d60fd29e6bb70a4efdba264312264a33a1dc87c",
+        "sizeBytes": 223632,
+        "width": 1920,
+        "height": 1080,
+        "sourcePlatform": "generated_artwork",
+        "sourceArtworkUri": "dropbox:Production/Short-form Current Release/publishing/rolodex_reconciliation_20261014_v001/runs/20261201_S06_FAITHFUL_ART_v001/media/S06_FAITHFUL_INFORMATION_WIDE_v001.png",
+        "sourceArtworkSha256": "39f7ca219f192d3fc9a38ab7a0b31c7fa068980ea715215c62afe26260745351",
+        "sourceArtworkSizeBytes": 2268181,
+        "preparedAt": "2026-12-02T06:38:24.122844+00:00"
       }
     },
     {

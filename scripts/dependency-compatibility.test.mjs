@@ -148,6 +148,6 @@ test("Patched security versions are installed across Next, PostHog DOMPurify, Po
   assert.equal(nextPkg.version, "15.5.28");
   assert.equal(postcssPkg.version, "8.5.32");
   assert.equal(selectorParserPkg.version, "7.1.7");
-  assert.equal(dompurifyPkg.version, "3.4.17");
+  assert.equal(dompurifyPkg.version, "3.5.0");
   assert.equal(fastUriPkg.version, "3.1.9");
 });
